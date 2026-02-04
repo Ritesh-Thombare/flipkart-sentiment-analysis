@@ -1,0 +1,23 @@
+artifact_path: file:c:/Users/Win/Desktop/flipkart-sentiment-analysis/notebook/mlruns/1/models/m-146ee246c5174c62a526304ee30f396d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-146ee246c5174c62a526304ee30f396d
+model_size_bytes: 209569
+model_uuid: m-146ee246c5174c62a526304ee30f396d
+prompts: null
+run_id: ce14e05ba14347d6aa8f50d97a5a300c
+utc_time_created: '2026-02-03 19:40:14.359985'
